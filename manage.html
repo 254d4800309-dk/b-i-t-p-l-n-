@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Trang Quản Lý</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Menu -->
+    <nav>
+      <ul>
+        <li><a href="index.html">Trang Chủ</a></li>
+        <li><a href="manage.html">Quản Lý</a></li>
+        <li><a href="debug.html">Debug</a></li>
+      </ul>
+    </nav>
+
+    <section class="form-section">
+      <h2>Trang Quản Lý Thói Quen</h2>
+
+      <form id="habitForm">
+        <input type="text" id="mssv" placeholder="Nhập mã sv" required />
+
+        <input type="text" id="ten" placeholder="Tên thói quen" required />
+
+        <input type="time" id="time" required />
+
+        <input
+          type="number"
+          id="duration"
+          placeholder="Thời lượng (phút)"
+          required
+        />
+
+        <input
+          type="number"
+          id="days"
+          placeholder="Số ngày thực hiện"
+          required
+        />
+
+        <textarea id="note" placeholder="Ghi chú"></textarea>
+
+        <button type="submit">Thêm</button>
+      </form>
+
+      <p id="message"></p>
+
+      <table>
+        <thead>
+          <tr>
+            <th>MSSV</th>
+            <th>Tên thói quen</th>
+            <th>Thời gian</th>
+            <th>Thời lượng</th>
+            <th>Số ngày</th>
+            <th>Ghi chú</th>
+          </tr>
+        </thead>
+        <tbody id="tableBody"></tbody>
+      </table>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
